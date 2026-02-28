@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quickscript-csv-cleaner-report"
+version = "0.1.0"
+description = "Offline-capable CSV cleaning + validation + dedupe pipeline with clean/errors/report/log outputs."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qcsv = "qcsv.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
